@@ -10,4 +10,11 @@ How about looking at some [repo source](../blob/master/README.htm)?
 
 [[images/puffball.jpg|alt=Puffy]]
 
-<img src="images/puffball.jpg" alt="missing" />
+<img src="wiki/images/puffball.jpg" width="40%" alt="missing" />
+
+<dl>
+<dt>A</dt>
+<dd>Summat</dd>
+<dt>B</dt>
+<dd>Summat else</dd>
+</dl>
