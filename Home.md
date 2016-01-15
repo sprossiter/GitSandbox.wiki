@@ -10,4 +10,4 @@ How about looking at some [repo source](../blob/master/README.htm)?
 
 [[images/puffball.jpg|alt=Puffy]]
 
-<img src="wiki/images/puffball.jpg" alt="missing" />
+<img src="images/puffball.jpg" alt="missing" />
