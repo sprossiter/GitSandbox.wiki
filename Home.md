@@ -6,4 +6,6 @@ I am **very** excited to be here because
 
 If you're excited now, have a look at [Page 2](Page2) or even [Page 3](Page Three)!
 
-How about looking at the [rendered HTML of some source](../blob/master/README.htm)?
+How about looking at some [repo source](../blob/master/README.htm)?
+
+![Puffball!](images/puffball.jpg)
