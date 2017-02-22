@@ -11,6 +11,8 @@ Puffy the Puffer image using Markdown image syntax `![Cat](wiki/images/puffball.
 If you're excited now, have a look at [Page 2](Page2) or even [one-subdir-deep page](OneSubdirPage)!
 Or *even* [two-subdir-deep page](TwoSubdirPage). (Notice I just give the have-to-be-unique page names as links and somehow it 'flattens' the directory structure internally. These pages are actually in `Pages\OneSubdirPage.md` and `Pages\Subdir\TwoSubdirPage.md`.)
 
+What happens when we link to [a page with a duplicate name in different directories](DuplicateNamePage)?
+
 We can use the 'real' links to access the *source* of the [one-subdir-deep page](wiki/Pages/OneSubdirPage.md) (via `wiki/Pages/OneSubdirPage.md`) and the [two-subdir-deep page](wiki/Pages/SubPages/TwoSubdirPage.md) (via `wiki/Pages/SubPages/TwoSubdirPage.md`).
 
 How about looking at some [repo source](../blob/master/README.htm) via a `../blob/master/README.htm` link?
