@@ -13,6 +13,8 @@ Or *even* [two-subdir-deep page](TwoSubdirPage). (Notice I just give the have-to
 
 What happens when we link to [a page with a duplicate name in different directories](DuplicateNamePage) (`DuplicateNamePage`)? Well, we get to one of them (the one in `Pages/DuplicateNamePage.md`) and, even more curiously, the Pages sidebar has two links but both go to this one (not the other one in `Pages\SubPages\DuplicateNamePage.md`)! That other one is still 'really' there (clone the Wiki repo to see!), but if we access [its source](wiki/Pages/SubPages/DuplicateNamePage.md) via `wiki/Pages/SubPages/DuplicateNamePage.md` we actually get the source of the other one! Double WTF.
 
+Although we're using Markdown links, it seems like the behaviour is tied to the underlying [Gollum](https://github.com/gollum) behaviour, as supported by [its tags](https://github.com/gollum/gollum/wiki#tags) which makes sense, even though the end result is a world of WTF.
+
 We can use the 'real' links to access the *source* of the [one-subdir-deep page](wiki/Pages/OneSubdirPage.md) (via `wiki/Pages/OneSubdirPage.md`) and the [two-subdir-deep page](wiki/Pages/SubPages/TwoSubdirPage.md) (via `wiki/Pages/SubPages/TwoSubdirPage.md`).
 
 How about looking at some [repo source](../blob/master/README.htm) via a `../blob/master/README.htm` link?
