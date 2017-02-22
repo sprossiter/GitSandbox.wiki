@@ -35,7 +35,3 @@ Include definition list via raw embedded HTML `<dl>` tags.
 </dl>
 
 **NB**: Although we're generally using Markdown links, the behaviour is tied to the underlying [Gollum](https://github.com/gollum) behaviour (Gollum is what the GitHub wikis use), and [the documentation of its tags](https://github.com/gollum/gollum/wiki#tags) makes some sense of the above, even though the end result is a world of WTF.
-
-Let's try a non-relative link to that cat image:
-
-![Cat](/images/puffball.jpg)
