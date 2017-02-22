@@ -6,7 +6,8 @@ I am **very** excited to be here because
 
 ![Cat](wiki/images/puffball.jpg)
 
-If you're excited now, have a look at [Page 2](Page2) or even [Page 3](Page Three)!
+If you're excited now, have a look at [Page 2](Page2) or even [one-subdir-deep page](OneSubdirPage)!
+Or *even* [two-subdir-deep page](TwoSubdirPage)
 
 How about looking at some [repo source](../blob/master/README.htm)?
 
